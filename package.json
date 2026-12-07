@@ -1,0 +1,16 @@
+{
+  "name": "trss-plugin-qq-welfare-sign",
+  "version": "1.0.3",
+  "description": "QQ福利签到 —— trss-yunzai 插件（OIDB 0x9e9a_0 / 0x9e99_0）",
+  "type": "module",
+  "main": "index.js",
+  "author": "atror (Android Xposed 版) / trss-yunzai 移植版",
+  "license": "MIT",
+  "keywords": ["yunzai", "trss-yunzai", "qq", "sign", "oidb"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/oidb.test.js"
+  }
+}
